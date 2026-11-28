@@ -20,15 +20,15 @@
       "source": "akshare-csi:000300"
     },
     "sp500": {
-      "peak": 7237.169921875,
-      "last_close": 7182.77978515625,
-      "last_day": "2026-11-25",
+      "peak": 7297.490234375,
+      "last_close": 7297.490234375,
+      "last_day": "2026-11-27",
       "source": "yahoo:^GSPC:price"
     },
     "nasdaq100": {
       "peak": 26746.099609375,
-      "last_close": 26046.900390625,
-      "last_day": "2026-11-25",
+      "last_close": 26726.390625,
+      "last_day": "2026-11-27",
       "source": "yahoo:^NDX:price"
     },
     "csi_dividend_lowvol": {
