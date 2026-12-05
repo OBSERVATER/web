@@ -22500,6 +22500,7 @@ day,instrument_id,name,close,source
 2026-12-01,nasdaq100,纳斯达克100,27523.76953125,yahoo:^NDX:price
 2026-12-02,nasdaq100,纳斯达克100,27367.560546875,yahoo:^NDX:price
 2026-12-03,nasdaq100,纳斯达克100,27610.990234375,yahoo:^NDX:price
+2026-12-04,nasdaq100,纳斯达克100,26895.390625,yahoo:^NDX:price
 2000-01-03,sp500,标普500,1455.219970703125,yahoo:^GSPC:price
 2000-01-04,sp500,标普500,1399.4200439453125,yahoo:^GSPC:price
 2000-01-05,sp500,标普500,1402.1099853515625,yahoo:^GSPC:price
@@ -29271,6 +29272,7 @@ day,instrument_id,name,close,source
 2026-12-01,sp500,标普500,7404.2001953125,yahoo:^GSPC:price
 2026-12-02,sp500,标普500,7401.259765625,yahoo:^GSPC:price
 2026-12-03,sp500,标普500,7405.97998046875,yahoo:^GSPC:price
+2026-12-04,sp500,标普500,7297.06982421875,yahoo:^GSPC:price
 2012-12-31,value100,价值100,1000.0,akshare-cni:980081
 2013-01-04,value100,价值100,1000.6886,akshare-cni:980081
 2013-01-07,value100,价值100,1006.4233,akshare-cni:980081
@@ -32651,3 +32653,4 @@ day,instrument_id,name,close,source
 2026-12-01,value100,价值100,4369.6414,akshare-cni:980081
 2026-12-02,value100,价值100,4321.3535,akshare-cni:980081
 2026-12-03,value100,价值100,4329.3765,akshare-cni:980081
+2026-12-04,value100,价值100,4317.3751,akshare-cni:980081
