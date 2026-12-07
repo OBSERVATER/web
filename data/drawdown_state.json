@@ -3,20 +3,20 @@
   "cycles": {
     "value100": {
       "peak": 4476.7275,
-      "last_close": 4317.3751,
-      "last_day": "2026-12-04",
+      "last_close": 4371.9621,
+      "last_day": "2026-12-07",
       "source": "akshare-cni:980081"
     },
     "csi_dividend": {
       "peak": 5594.87,
-      "last_close": 5432.61,
-      "last_day": "2026-12-04",
+      "last_close": 5499.92,
+      "last_day": "2026-12-07",
       "source": "akshare-csi:000922"
     },
     "csi300": {
       "peak": 4114.32,
-      "last_close": 4005.79,
-      "last_day": "2026-12-04",
+      "last_close": 3994.11,
+      "last_day": "2026-12-07",
       "source": "akshare-csi:000300"
     },
     "sp500": {
@@ -33,8 +33,8 @@
     },
     "csi_dividend_lowvol": {
       "peak": 11620.31,
-      "last_close": 11341.04,
-      "last_day": "2026-12-04",
+      "last_close": 11390.04,
+      "last_day": "2026-12-07",
       "source": "akshare-csi:H30269"
     }
   },

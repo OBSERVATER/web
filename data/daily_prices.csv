@@ -5323,6 +5323,7 @@ day,instrument_id,name,close,source
 2026-12-02,csi300,沪深300,4076.09,akshare-csi:000300
 2026-12-03,csi300,沪深300,4059.93,akshare-csi:000300
 2026-12-04,csi300,沪深300,4005.79,akshare-csi:000300
+2026-12-07,csi300,沪深300,3994.11,akshare-csi:000300
 2004-12-31,csi_dividend,中证红利,1000.0,akshare-csi:000922
 2005-01-04,csi_dividend,中证红利,981.56,akshare-csi:000922
 2005-01-05,csi_dividend,中证红利,986.54,akshare-csi:000922
@@ -10647,6 +10648,7 @@ day,instrument_id,name,close,source
 2026-12-02,csi_dividend,中证红利,5465.5,akshare-csi:000922
 2026-12-03,csi_dividend,中证红利,5457.49,akshare-csi:000922
 2026-12-04,csi_dividend,中证红利,5432.61,akshare-csi:000922
+2026-12-07,csi_dividend,中证红利,5499.92,akshare-csi:000922
 2005-12-30,csi_dividend_lowvol,红利低波,1009.34,akshare-csi:H30269
 2006-01-04,csi_dividend_lowvol,红利低波,1009.34,akshare-csi:H30269
 2006-01-05,csi_dividend_lowvol,红利低波,1032.57,akshare-csi:H30269
@@ -15729,6 +15731,7 @@ day,instrument_id,name,close,source
 2026-12-02,csi_dividend_lowvol,红利低波,11298.12,akshare-csi:H30269
 2026-12-03,csi_dividend_lowvol,红利低波,11284.95,akshare-csi:H30269
 2026-12-04,csi_dividend_lowvol,红利低波,11341.04,akshare-csi:H30269
+2026-12-07,csi_dividend_lowvol,红利低波,11390.04,akshare-csi:H30269
 2000-01-03,nasdaq100,纳斯达克100,3790.550048828125,yahoo:^NDX:price
 2000-01-04,nasdaq100,纳斯达克100,3546.199951171875,yahoo:^NDX:price
 2000-01-05,nasdaq100,纳斯达克100,3507.31005859375,yahoo:^NDX:price
@@ -32654,3 +32657,4 @@ day,instrument_id,name,close,source
 2026-12-02,value100,价值100,4321.3535,akshare-cni:980081
 2026-12-03,value100,价值100,4329.3765,akshare-cni:980081
 2026-12-04,value100,价值100,4317.3751,akshare-cni:980081
+2026-12-07,value100,价值100,4371.9621,akshare-cni:980081
