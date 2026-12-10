@@ -3,49 +3,40 @@
   "cycles": {
     "value100": {
       "peak": 4476.7275,
-      "last_close": 4381.5851,
-      "last_day": "2026-12-08",
+      "last_close": 4347.7353,
+      "last_day": "2026-12-09",
       "source": "akshare-cni:980081"
     },
     "csi_dividend": {
       "peak": 5594.87,
-      "last_close": 5531.3,
-      "last_day": "2026-12-08",
+      "last_close": 5507.42,
+      "last_day": "2026-12-09",
       "source": "akshare-csi:000922"
     },
     "csi300": {
       "peak": 4114.32,
-      "last_close": 4013.84,
-      "last_day": "2026-12-08",
+      "last_close": 3995.85,
+      "last_day": "2026-12-09",
       "source": "akshare-csi:000300"
     },
     "sp500": {
       "peak": 7405.97998046875,
-      "last_close": 7222.5400390625,
-      "last_day": "2026-12-07",
+      "last_close": 7257.080078125,
+      "last_day": "2026-12-08",
       "source": "yahoo:^GSPC:price"
     },
     "nasdaq100": {
-      "peak": 26454.1796875,
-      "last_close": 26454.1796875,
-      "last_day": "2026-12-07",
+      "peak": 26691.380859375,
+      "last_close": 26691.380859375,
+      "last_day": "2026-12-08",
       "source": "yahoo:^NDX:price"
     },
     "csi_dividend_lowvol": {
       "peak": 11620.31,
-      "last_close": 11355.34,
-      "last_day": "2026-12-08",
+      "last_close": 11293.16,
+      "last_day": "2026-12-09",
       "source": "akshare-csi:H30269"
     }
   },
-  "pending": [
-    {
-      "id": "nasdaq100:2026-12-07:27610.99023438:26454.17968750",
-      "instrument_id": "nasdaq100",
-      "name": "纳斯达克100",
-      "day": "2026-12-07",
-      "drop_pct": 4.189674245854462,
-      "close": 26454.1796875
-    }
-  ]
+  "pending": []
 }
