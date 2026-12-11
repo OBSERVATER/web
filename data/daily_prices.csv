@@ -5327,6 +5327,7 @@ day,instrument_id,name,close,source
 2026-12-08,csi300,沪深300,4013.84,akshare-csi:000300
 2026-12-09,csi300,沪深300,3995.85,akshare-csi:000300
 2026-12-10,csi300,沪深300,4016.95,akshare-csi:000300
+2026-12-11,csi300,沪深300,3989.75,akshare-csi:000300
 2004-12-31,csi_dividend,中证红利,1000.0,akshare-csi:000922
 2005-01-04,csi_dividend,中证红利,981.56,akshare-csi:000922
 2005-01-05,csi_dividend,中证红利,986.54,akshare-csi:000922
@@ -15741,6 +15742,7 @@ day,instrument_id,name,close,source
 2026-12-08,csi_dividend_lowvol,红利低波,11355.34,akshare-csi:H30269
 2026-12-09,csi_dividend_lowvol,红利低波,11293.16,akshare-csi:H30269
 2026-12-10,csi_dividend_lowvol,红利低波,11313.08,akshare-csi:H30269
+2026-12-11,csi_dividend_lowvol,红利低波,11302.51,akshare-csi:H30269
 2000-01-03,nasdaq100,纳斯达克100,3790.550048828125,yahoo:^NDX:price
 2000-01-04,nasdaq100,纳斯达克100,3546.199951171875,yahoo:^NDX:price
 2000-01-05,nasdaq100,纳斯达克100,3507.31005859375,yahoo:^NDX:price
@@ -22516,6 +22518,7 @@ day,instrument_id,name,close,source
 2026-12-07,nasdaq100,纳斯达克100,26454.1796875,yahoo:^NDX:price
 2026-12-08,nasdaq100,纳斯达克100,26691.380859375,yahoo:^NDX:price
 2026-12-09,nasdaq100,纳斯达克100,26852.439453125,yahoo:^NDX:price
+2026-12-10,nasdaq100,纳斯达克100,25980.119140625,yahoo:^NDX:price
 2000-01-03,sp500,标普500,1455.219970703125,yahoo:^GSPC:price
 2000-01-04,sp500,标普500,1399.4200439453125,yahoo:^GSPC:price
 2000-01-05,sp500,标普500,1402.1099853515625,yahoo:^GSPC:price
@@ -29291,6 +29294,7 @@ day,instrument_id,name,close,source
 2026-12-07,sp500,标普500,7222.5400390625,yahoo:^GSPC:price
 2026-12-08,sp500,标普500,7257.080078125,yahoo:^GSPC:price
 2026-12-09,sp500,标普500,7258.06982421875,yahoo:^GSPC:price
+2026-12-10,sp500,标普500,7046.56982421875,yahoo:^GSPC:price
 2012-12-31,value100,价值100,1000.0,akshare-cni:980081
 2013-01-04,value100,价值100,1000.6886,akshare-cni:980081
 2013-01-07,value100,价值100,1006.4233,akshare-cni:980081
@@ -32675,3 +32679,5 @@ day,instrument_id,name,close,source
 2026-12-07,value100,价值100,4371.9621,akshare-cni:980081
 2026-12-08,value100,价值100,4381.5851,akshare-cni:980081
 2026-12-09,value100,价值100,4347.7353,akshare-cni:980081
+2026-12-10,value100,价值100,4358.3255,akshare-cni:980081
+2026-12-11,value100,价值100,4387.6066,akshare-cni:980081
