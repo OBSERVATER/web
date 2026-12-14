@@ -9,14 +9,14 @@
     },
     "csi_dividend": {
       "peak": 5594.87,
-      "last_close": 5512.22,
-      "last_day": "2026-12-11",
+      "last_close": 5591.2,
+      "last_day": "2026-12-14",
       "source": "akshare-csi:000922"
     },
     "csi300": {
       "peak": 4114.32,
-      "last_close": 3989.75,
-      "last_day": "2026-12-11",
+      "last_close": 3998.25,
+      "last_day": "2026-12-14",
       "source": "akshare-csi:000300"
     },
     "sp500": {
@@ -33,8 +33,8 @@
     },
     "csi_dividend_lowvol": {
       "peak": 11620.31,
-      "last_close": 11302.51,
-      "last_day": "2026-12-11",
+      "last_close": 11392.41,
+      "last_day": "2026-12-14",
       "source": "akshare-csi:H30269"
     }
   },
