@@ -15,20 +15,20 @@
     },
     "csi300": {
       "peak": 4114.32,
-      "last_close": 3992.54,
-      "last_day": "2026-12-17",
+      "last_close": 3990.7,
+      "last_day": "2026-12-18",
       "source": "akshare-csi:000300"
     },
     "sp500": {
-      "peak": 7196.60009765625,
-      "last_close": 7196.60009765625,
-      "last_day": "2026-12-17",
+      "peak": 7301.330078125,
+      "last_close": 7301.330078125,
+      "last_day": "2026-12-18",
       "source": "yahoo:^GSPC:price"
     },
     "nasdaq100": {
-      "peak": 27406.2890625,
-      "last_close": 27406.2890625,
-      "last_day": "2026-12-17",
+      "peak": 27826.759765625,
+      "last_close": 27826.759765625,
+      "last_day": "2026-12-18",
       "source": "yahoo:^NDX:price"
     },
     "csi_dividend_lowvol": {

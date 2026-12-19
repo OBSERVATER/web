@@ -5332,6 +5332,7 @@ day,instrument_id,name,close,source
 2026-12-15,csi300,沪深300,3991.33,akshare-csi:000300
 2026-12-16,csi300,沪深300,3995.2,akshare-csi:000300
 2026-12-17,csi300,沪深300,3992.54,akshare-csi:000300
+2026-12-18,csi300,沪深300,3990.7,akshare-csi:000300
 2004-12-31,csi_dividend,中证红利,1000.0,akshare-csi:000922
 2005-01-04,csi_dividend,中证红利,981.56,akshare-csi:000922
 2005-01-05,csi_dividend,中证红利,986.54,akshare-csi:000922
@@ -22539,6 +22540,7 @@ day,instrument_id,name,close,source
 2026-12-15,nasdaq100,纳斯达克100,25728.48046875,yahoo:^NDX:price
 2026-12-16,nasdaq100,纳斯达克100,26252.6796875,yahoo:^NDX:price
 2026-12-17,nasdaq100,纳斯达克100,27406.2890625,yahoo:^NDX:price
+2026-12-18,nasdaq100,纳斯达克100,27826.759765625,yahoo:^NDX:price
 2000-01-03,sp500,标普500,1455.219970703125,yahoo:^GSPC:price
 2000-01-04,sp500,标普500,1399.4200439453125,yahoo:^GSPC:price
 2000-01-05,sp500,标普500,1402.1099853515625,yahoo:^GSPC:price
@@ -29320,6 +29322,7 @@ day,instrument_id,name,close,source
 2026-12-15,sp500,标普500,6893.4599609375,yahoo:^GSPC:price
 2026-12-16,sp500,标普500,6974.080078125,yahoo:^GSPC:price
 2026-12-17,sp500,标普500,7196.60009765625,yahoo:^GSPC:price
+2026-12-18,sp500,标普500,7301.330078125,yahoo:^GSPC:price
 2012-12-31,value100,价值100,1000.0,akshare-cni:980081
 2013-01-04,value100,价值100,1000.6886,akshare-cni:980081
 2013-01-07,value100,价值100,1006.4233,akshare-cni:980081
