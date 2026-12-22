@@ -543,8 +543,9 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-18,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.24,,guzhibiao-public-funddb-history,
 2026-12-18,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.58,3990.7,csindex-official-public,
 2026-12-20,csi300,沪深300,cn,000300,pe_ttm,danjuan-native,13.1429,3990.7,danjuan-public,0.5784
-2026-12-21,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.56,3987.46,csindex-official-public,
-2026-12-21,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.24,,guzhibiao-public-funddb-history,
+2026-12-21,csi300,沪深300,cn,000300,pe_ttm,danjuan-native,13.1394,3987.46,danjuan-public,0.5784
+2026-12-22,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.46,3956.55,csindex-official-public,
+2026-12-22,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.2,,guzhibiao-public-funddb-history,
 2016-09-14,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.72,,guzhibiao-public-funddb-history,
 2016-09-23,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.68,,guzhibiao-public-funddb-history,
 2016-09-30,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.65,,guzhibiao-public-funddb-history,
@@ -1086,8 +1087,8 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-11,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.27,,csindex-official-public,
 2026-12-18,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.18,,guzhibiao-public-funddb-history,
 2026-12-18,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.78,,csindex-official-public,
-2026-12-21,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.81,,csindex-official-public,
-2026-12-21,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.18,,guzhibiao-public-funddb-history,
+2026-12-22,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.77,,csindex-official-public,
+2026-12-22,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.22,,guzhibiao-public-funddb-history,
 2016-11-04,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.45,,guzhibiao-public-funddb-history,
 2016-11-11,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.41,,guzhibiao-public-funddb-history,
 2016-11-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.4,,guzhibiao-public-funddb-history,
@@ -1618,8 +1619,8 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-11,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,4.78,,csindex-official-public,
 2026-12-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.62,,guzhibiao-public-funddb-history,
 2026-12-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,5.02,,csindex-official-public,
-2026-12-21,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,5.07,,csindex-official-public,
-2026-12-21,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.62,,guzhibiao-public-funddb-history,
+2026-12-22,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,5.01,,csindex-official-public,
+2026-12-22,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.65,,guzhibiao-public-funddb-history,
 2016-09-30,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.05,,stockcheck-public-history,
 2016-10-07,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.09,,stockcheck-public-history,
 2016-10-14,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.09,,stockcheck-public-history,
@@ -2994,7 +2995,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-11-29,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,25.6089,,danjuan-public-history,
 2026-12-06,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,24.7821,,danjuan-public-history,
 2026-12-13,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,24.1256,,danjuan-public-history,
-2026-12-17,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,25.0708,,danjuan-public,0.1284
+2026-12-20,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,28.4193,,danjuan-public,0.3708
 2026-09-30,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.9938636719,10279.23,reconstructed:csi+eastmoney:market_cap_harmonic,
 2026-10-09,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.87278591379,10018.54,reconstructed:csi+eastmoney:market_cap_harmonic,
 2026-10-16,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.76814116085,9716.5,reconstructed:csi+eastmoney:market_cap_harmonic,
@@ -3530,7 +3531,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-11-29,sp500,标普500,us,SP500,pe_ttm,aggregate,22.674,7297.49,danjuan-public-history,
 2026-12-06,sp500,标普500,us,SP500,pe_ttm,aggregate,22.266,7297.07,danjuan-public-history,
 2026-12-13,sp500,标普500,us,SP500,pe_ttm,aggregate,21.4831,7066.17,danjuan-public-history,
-2026-12-17,sp500,标普500,us,SP500,pe_ttm,aggregate,22.1391,7196.6,danjuan-public,0.2124
+2026-12-20,sp500,标普500,us,SP500,pe_ttm,aggregate,22.2982,7301.33,danjuan-public,0.2208
 2026-09-30,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.83200440839,4413.04,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-10-09,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.90748519804,4457.38,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-10-16,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.83366953655,4409.97,reconstructed:cni+eastmoney:index_weight_harmonic,
@@ -3552,5 +3553,5 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-12,value100,价值100,cn,980081,pe_ttm,aggregate,8.9217,4387.6066,cnindex-official-public,
 2026-12-18,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.22890784964,4422.22,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-12-19,value100,价值100,cn,980081,pe_ttm,aggregate,8.473,4422.22,cnindex-official-public,
-2026-12-21,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.21516992155,4402.48,reconstructed:cni+eastmoney:index_weight_harmonic,
-2026-12-21,value100,价值100,cn,980081,pe_ttm,aggregate,8.473,4402.48,cnindex-official-public,
+2026-12-22,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.28994201973,4431.25,reconstructed:cni+eastmoney:index_weight_harmonic,
+2026-12-22,value100,价值100,cn,980081,pe_ttm,aggregate,8.4503,4431.25,cnindex-official-public,
