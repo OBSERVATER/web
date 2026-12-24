@@ -543,9 +543,9 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-18,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.24,,guzhibiao-public-funddb-history,
 2026-12-18,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.58,3990.7,csindex-official-public,
 2026-12-20,csi300,沪深300,cn,000300,pe_ttm,danjuan-native,13.1429,3990.7,danjuan-public,0.5784
-2026-12-22,csi300,沪深300,cn,000300,pe_ttm,danjuan-native,13.1291,3956.55,danjuan-public,0.5752
-2026-12-23,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.36,3929.45,csindex-official-public,
-2026-12-23,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.2,,guzhibiao-public-funddb-history,
+2026-12-23,csi300,沪深300,cn,000300,pe_ttm,danjuan-native,13.1045,3929.45,danjuan-public,0.57
+2026-12-24,csi300,沪深300,cn,000300,pe_ttm,aggregate,15.35,3929.5,csindex-official-public,
+2026-12-24,csi300,沪深300,cn,000300,pe_ttm,funddb-native-unverified,13.19,,guzhibiao-public-funddb-history,
 2016-09-14,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.72,,guzhibiao-public-funddb-history,
 2016-09-23,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.68,,guzhibiao-public-funddb-history,
 2016-09-30,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,3.65,,guzhibiao-public-funddb-history,
@@ -1087,8 +1087,8 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-11,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.27,,csindex-official-public,
 2026-12-18,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.18,,guzhibiao-public-funddb-history,
 2026-12-18,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.78,,csindex-official-public,
-2026-12-23,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.75,,csindex-official-public,
-2026-12-23,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.16,,guzhibiao-public-funddb-history,
+2026-12-24,csi_dividend,中证红利,cn,000922,dyr,aggregate,4.77,,csindex-official-public,
+2026-12-24,csi_dividend,中证红利,cn,000922,dyr,funddb-native-unverified,4.11,,guzhibiao-public-funddb-history,
 2016-11-04,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.45,,guzhibiao-public-funddb-history,
 2016-11-11,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.41,,guzhibiao-public-funddb-history,
 2016-11-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.4,,guzhibiao-public-funddb-history,
@@ -1619,8 +1619,8 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-11,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,4.78,,csindex-official-public,
 2026-12-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.62,,guzhibiao-public-funddb-history,
 2026-12-18,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,5.02,,csindex-official-public,
-2026-12-23,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,4.96,,csindex-official-public,
-2026-12-23,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.58,,guzhibiao-public-funddb-history,
+2026-12-24,csi_dividend_lowvol,红利低波,cn,H30269,dyr,aggregate,4.99,,csindex-official-public,
+2026-12-24,csi_dividend_lowvol,红利低波,cn,H30269,dyr,funddb-native-unverified,4.53,,guzhibiao-public-funddb-history,
 2016-09-30,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.05,,stockcheck-public-history,
 2016-10-07,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.09,,stockcheck-public-history,
 2016-10-14,hscgsi,恒生消费,hk,HSCGSI,pb,aggregate,2.09,,stockcheck-public-history,
@@ -2476,7 +2476,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2016-12-11,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.3737,,danjuan-public-history,
 2016-12-18,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.668,,danjuan-public-history,
 2016-12-25,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.6801,,danjuan-public-history,
-2016-12-26,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.8125,,danjuan-public-history,
+2016-12-27,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.6006,,danjuan-public-history,
 2017-01-08,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,27.1955,,danjuan-public-history,
 2017-01-15,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,27.3994,,danjuan-public-history,
 2017-01-22,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,26.9678,,danjuan-public-history,
@@ -2996,7 +2996,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-06,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,24.7821,,danjuan-public-history,
 2026-12-13,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,24.1256,,danjuan-public-history,
 2026-12-20,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,28.4193,,danjuan-public-history,
-2026-12-21,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,28.0859,,danjuan-public,0.3516
+2026-12-22,nasdaq100,纳斯达克100,us,NDX,pe_ttm,aggregate,28.4537,,danjuan-public,0.3744
 2026-09-30,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.9938636719,10279.23,reconstructed:csi+eastmoney:market_cap_harmonic,
 2026-10-09,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.87278591379,10018.54,reconstructed:csi+eastmoney:market_cap_harmonic,
 2026-10-16,pharma50,医药50,cn,931140,pb,market_cap_harmonic,3.76814116085,9716.5,reconstructed:csi+eastmoney:market_cap_harmonic,
@@ -3013,7 +3013,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2016-12-11,sp500,标普500,us,SP500,pe_ttm,aggregate,23.8444,2259.53,danjuan-public-history,
 2016-12-18,sp500,标普500,us,SP500,pe_ttm,aggregate,23.9018,2258.07,danjuan-public-history,
 2016-12-25,sp500,标普500,us,SP500,pe_ttm,aggregate,23.8972,2263.79,danjuan-public-history,
-2016-12-26,sp500,标普500,us,SP500,pe_ttm,aggregate,23.9522,2263.79,danjuan-public-history,
+2016-12-27,sp500,标普500,us,SP500,pe_ttm,aggregate,23.7543,2268.88,danjuan-public-history,
 2017-01-08,sp500,标普500,us,SP500,pe_ttm,aggregate,23.961,2276.98,danjuan-public-history,
 2017-01-15,sp500,标普500,us,SP500,pe_ttm,aggregate,23.9147,2274.64,danjuan-public-history,
 2017-01-22,sp500,标普500,us,SP500,pe_ttm,aggregate,23.5059,2271.31,danjuan-public-history,
@@ -3533,7 +3533,7 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-06,sp500,标普500,us,SP500,pe_ttm,aggregate,22.266,7297.07,danjuan-public-history,
 2026-12-13,sp500,标普500,us,SP500,pe_ttm,aggregate,21.4831,7066.17,danjuan-public-history,
 2026-12-20,sp500,标普500,us,SP500,pe_ttm,aggregate,22.2981,7301.33,danjuan-public-history,
-2026-12-21,sp500,标普500,us,SP500,pe_ttm,aggregate,22.2171,7349.16,danjuan-public,0.216
+2026-12-22,sp500,标普500,us,SP500,pe_ttm,aggregate,22.383,7318.07,danjuan-public,0.2252
 2026-09-30,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.83200440839,4413.04,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-10-09,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.90748519804,4457.38,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-10-16,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,8.83366953655,4409.97,reconstructed:cni+eastmoney:index_weight_harmonic,
@@ -3555,5 +3555,5 @@ day,instrument_id,instrument_name,market,code,metric,weighting,value,point,sourc
 2026-12-12,value100,价值100,cn,980081,pe_ttm,aggregate,8.9217,4387.6066,cnindex-official-public,
 2026-12-18,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.22890784964,4422.22,reconstructed:cni+eastmoney:index_weight_harmonic,
 2026-12-19,value100,价值100,cn,980081,pe_ttm,aggregate,8.473,4422.22,cnindex-official-public,
-2026-12-23,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.33569904247,4457.61,reconstructed:cni+eastmoney:index_weight_harmonic,
-2026-12-23,value100,价值100,cn,980081,pe_ttm,aggregate,8.5306,4457.61,cnindex-official-public,
+2026-12-24,value100,价值100,cn,980081,pe_ttm,index_weight_harmonic,9.28490358102,4420.57,reconstructed:cni+eastmoney:index_weight_harmonic,
+2026-12-24,value100,价值100,cn,980081,pe_ttm,aggregate,8.5876,4420.57,cnindex-official-public,
